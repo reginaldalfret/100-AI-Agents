@@ -1,3 +1,4 @@
+/** Runtime configuration loader merging agent.json with environment overrides. */
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 
