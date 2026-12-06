@@ -1,3 +1,4 @@
+/** HTTP server and static frontend entrypoint for generated agents. */
 import http from "node:http";
 import { agentInfo, health, runAgent } from "./agent.js";
 
