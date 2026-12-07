@@ -1,3 +1,4 @@
+/** Ollama HTTP client wrapper for agent model inference. */
 import http from "node:http";
 import https from "node:https";
 
