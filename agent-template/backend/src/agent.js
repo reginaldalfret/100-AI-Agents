@@ -1,3 +1,4 @@
+/** Shared agent request, health, and info handlers for the 100-to-1 runtime. */
 import {
   generateWithOllama,
   modelHealth,
