@@ -1,3 +1,4 @@
+/** Capability gate validating incoming task scope and returning routing hints. */
 /**
  * SA-S03 & 100 AI Agents Platform — Intelligent Permissive Capability Gate
  * Evaluates semantic relevance, safety, and specialist routing recommendations.
