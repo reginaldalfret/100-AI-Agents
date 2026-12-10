@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering health manager (desktop).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { HealthManager } from '../../desktop/main/health-manager.js';
