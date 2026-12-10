@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering migration (database).
+ */
 import test, { describe } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
