@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering connection (database).
+ */
 import test, { describe, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { dbConfig } from '../../platform/database/config.js';
