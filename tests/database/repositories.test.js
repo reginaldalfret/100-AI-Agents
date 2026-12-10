@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering repositories (database).
+ */
 import test, { describe, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { pool, setPool } from '../../platform/database/client.js';
