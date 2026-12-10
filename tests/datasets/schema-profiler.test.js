@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering schema profiler (datasets).
+ */
 import assert from "node:assert";
 import { parseCSV } from "../../platform/datasets/dataset-parser.js";
 import { profileDataset, inferSqlType } from "../../platform/datasets/schema-profiler.js";
