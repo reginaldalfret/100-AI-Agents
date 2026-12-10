@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering local only agent selection (agents).
+ */
 ﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { networkPolicy } from '../../platform/agents/network-policy.js';
