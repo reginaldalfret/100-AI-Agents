@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering api origin (deployment).
+ */
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
