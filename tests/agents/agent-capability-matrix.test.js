@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering agent capability matrix (agents).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
 import { fileURLToPath } from 'node:url';
