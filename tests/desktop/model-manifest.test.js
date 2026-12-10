@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering model manifest (desktop).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { PreflightChecks } from '../../desktop/installer/checks.js';
