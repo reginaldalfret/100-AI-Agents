@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering auto agent routing (agents).
+ */
 ﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { orchestratorController } from '../../platform/orchestrator/orchestrator-controller.js';
