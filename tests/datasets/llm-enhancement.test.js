@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering llm enhancement (datasets).
+ */
 import assert from "node:assert";
 import { enhanceResultWithLLM } from "../../platform/datasets/dataset-analyst-agent.js";
 
