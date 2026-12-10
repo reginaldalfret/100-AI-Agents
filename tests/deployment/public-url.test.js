@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering public url (deployment).
+ */
 import test from "node:test";
 import assert from "node:assert/strict";
 
