@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering capability gate (core).
+ */
 import test, { describe } from "node:test";
 import assert from "node:assert/strict";
 import path from "node:path";
