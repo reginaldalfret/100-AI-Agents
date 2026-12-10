@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering fedora wsl (environment).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
 import { execSync } from 'node:child_process';
