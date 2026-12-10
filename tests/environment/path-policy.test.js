@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering path policy (environment).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
 import fs from 'node:fs';
