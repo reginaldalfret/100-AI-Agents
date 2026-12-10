@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering process manager (desktop).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { ProcessManager } from '../../desktop/main/process-manager.js';
