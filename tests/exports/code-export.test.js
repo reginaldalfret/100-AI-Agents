@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering code export (exports).
+ */
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { globalResponseExportEngine } from '../../platform/exports/response-export-engine.js';
