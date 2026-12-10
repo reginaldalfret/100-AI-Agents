@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering agent redirect (agents).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { agentScopeGuard } from '../../platform/intelligence/agent-scope-guard.js';
