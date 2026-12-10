@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering evidence reasoning (core).
+ */
 import test, { describe } from "node:test";
 import assert from "node:assert/strict";
 import { synthesizeEpistemicFindings, formatGroundedAnswer, EpistemicType } from "../platform/intelligence/index.js";
