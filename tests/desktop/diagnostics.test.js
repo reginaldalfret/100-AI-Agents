@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering diagnostics (desktop).
+ */
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { SystemDiagnostics } from '../../desktop/main/diagnostics.js';
