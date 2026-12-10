@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering agent selection security (agents).
+ */
 ﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { requireConfirmation, isWorkspaceAccessAllowed } from '../../platform/agents/agent-permissions.js';
