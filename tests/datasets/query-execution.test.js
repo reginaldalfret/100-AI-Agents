@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering query execution (datasets).
+ */
 import assert from "node:assert";
 import { ingestDatasetFile, deleteDataset } from "../../platform/datasets/dataset-registry.js";
 import { executeDatasetSQL } from "../../platform/datasets/sql-engine.js";
