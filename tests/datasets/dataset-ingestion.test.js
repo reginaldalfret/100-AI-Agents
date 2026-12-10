@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering dataset ingestion (datasets).
+ */
 import assert from "node:assert";
 import fs from "node:fs";
 import path from "node:path";
