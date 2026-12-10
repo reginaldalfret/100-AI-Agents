@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering sql generation (datasets).
+ */
 import assert from "node:assert";
 import { generateDeterministicSQL } from "../../platform/datasets/sql-generator.js";
 
