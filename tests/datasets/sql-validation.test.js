@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering sql validation (datasets).
+ */
 import assert from "node:assert";
 import { validateReadOnlySQL } from "../../platform/datasets/sql-engine.js";
 
