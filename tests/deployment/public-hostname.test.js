@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering public hostname (deployment).
+ */
 import test from "node:test";
 import assert from "node:assert/strict";
 import dns from "node:dns/promises";
