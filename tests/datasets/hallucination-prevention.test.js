@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering hallucination prevention (datasets).
+ */
 import assert from "node:assert";
 import { enhanceResultWithLLM } from "../../platform/datasets/dataset-analyst-agent.js";
 
