@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Test suite covering jetson node (compute).
+ */
 import test from "node:test";
 import assert from "node:assert/strict";
 
